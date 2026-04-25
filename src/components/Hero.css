@@ -105,7 +105,63 @@
 @media (max-width: 768px) {
   .hero {
     padding-top: 8rem;
+    padding-bottom: 4rem;
   }
-  .icon-left { left: 5%; top: 5%; }
-  .icon-right { right: 5%; top: 20%; }
+  .heading-xl {
+    font-size: clamp(2.5rem, 12vw, 4rem);
+    margin-bottom: 1rem;
+    display: block; /* Change from flex column to block for natural wrapping */
+  }
+  .title-row {
+    display: block; /* Allow text to wrap naturally */
+    overflow: visible;
+    padding: 0;
+  }
+  .arrow-accent {
+    display: inline-flex;
+    vertical-align: middle;
+    margin-right: 0.5rem;
+  }
+  .arrow-accent svg {
+    width: 32px !important;
+    height: 32px !important;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+    padding: 0 1rem;
+    margin-bottom: 2.5rem;
+  }
+  .hero-btn {
+    padding: 1rem 2.5rem;
+    font-size: 1rem;
+  }
+  .icon-left { 
+    left: 2%; 
+    top: 10%; 
+    opacity: 0.3; /* Reduce opacity so it doesn't distract from text */
+    transform: scale(0.7);
+  }
+  .icon-right { 
+    right: 2%; 
+    top: 15%; 
+    opacity: 0.3;
+    transform: scale(0.7);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding-top: 7rem;
+  }
+  .heading-xl {
+    font-size: clamp(2rem, 15vw, 3rem);
+    line-height: 1.2;
+  }
+  .arrow-accent svg {
+    width: 24px !important;
+    height: 24px !important;
+  }
+  .icon-left, .icon-right {
+    display: none; /* Hide floating icons on very small screens to avoid clutter */
+  }
 }

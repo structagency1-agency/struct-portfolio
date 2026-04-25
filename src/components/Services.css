@@ -154,11 +154,33 @@
 }
 
 @media (max-width: 768px) {
+  .services-header {
+    margin-bottom: 2.5rem;
+  }
+
   .services-bento-grid {
     grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 0.5rem;
   }
   
   .bento-large, .bento-wide, .bento-medium, .bento-small {
     grid-column: span 1;
+    grid-row: span 1;
+    min-height: 250px;
+  }
+
+  .service-card {
+    padding: 1.5rem;
+  }
+
+  .service-icon-wrapper {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 1.5rem;
+  }
+
+  .service-title {
+    font-size: 1.25rem;
   }
 }

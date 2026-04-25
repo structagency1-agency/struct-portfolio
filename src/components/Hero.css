@@ -1,0 +1,111 @@
+.hero {
+  min-height: 100vh;
+  padding-top: 10rem;
+  background: transparent; /* Changed to transparent since App handles background */
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.hero-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 10;
+}
+
+.heading-xl {
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.03em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow: hidden;
+  padding: 0.2rem 0;
+}
+
+.text-light {
+  color: var(--color-text-light);
+}
+
+.arrow-accent {
+  color: var(--color-primary-light);
+  display: flex;
+  align-items: center;
+}
+
+.hero-subtitle {
+  color: var(--color-text-muted);
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+.btn-wrapper {
+  margin-bottom: 5rem;
+  display: inline-block;
+}
+
+.hero-btn {
+  padding: 1.2rem 3.5rem;
+  font-size: 1.1rem;
+}
+
+.floating-icon {
+  position: absolute;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+.icon-left {
+  top: 15%;
+  left: 10%;
+}
+
+.icon-right {
+  top: 25%;
+  right: 15%;
+}
+
+.hero-image-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.image-border {
+  border-radius: var(--radius-xl);
+  padding: 1rem;
+  background: var(--gradient-glass);
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.8), inset 0 1px 0 rgba(255,255,255,0.1);
+  border: 1px solid var(--color-border);
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: unset;
+  object-fit: contain;
+  border-radius: calc(var(--radius-xl) - 1rem);
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 8rem;
+  }
+  .icon-left { left: 5%; top: 5%; }
+  .icon-right { right: 5%; top: 20%; }
+}
